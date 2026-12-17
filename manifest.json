@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "DQ Nutrition & Calorie Calculator",
+  "short_name": "DQ Calc",
+  "version": "1.0.0",
+  "description": "Calculate Dairy Queen calories, protein, carbs, sugar, fat, sodium & estimated 2026 meal prices offline in one click.",
+  "homepage_url": "https://www.thequeendairymenu.us/dairy-queen-calculator",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "DQ Nutrition & Calorie Calculator",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "permissions": [],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "dq-nutrition-calculator@thequeendairymenu.us",
+      "strict_min_version": "109.0",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
+    }
+  }
+}

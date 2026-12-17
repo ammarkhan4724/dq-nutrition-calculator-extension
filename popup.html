@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DQ Nutrition &amp; Calorie Calculator</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header class="hdr">
+    <div class="hdr-top">
+      <div>
+        <h1>DQ Nutrition Calculator</h1>
+        <p class="hdr-sub">Official DQ nutrition &amp; 2026 typical prices</p>
+      </div>
+      <a class="hdr-badge" href="https://www.thequeendairymenu.us/dq-cake-calculator" target="_blank" rel="noopener">🎂 Cake Calc</a>
+    </div>
+
+    <div class="kpi-row">
+      <div class="kpi kpi-navy">
+        <span class="kpi-val" id="t-price">$0.00</span>
+        <span class="kpi-lbl">Est. Total</span>
+      </div>
+      <div class="kpi kpi-red">
+        <span class="kpi-val" id="t-cal">0</span>
+        <span class="kpi-lbl">Calories</span>
+      </div>
+    </div>
+
+    <div class="macros" aria-label="Macro summary">
+      <div><strong id="m-pro">0g</strong><span>Pro</span></div>
+      <div><strong id="m-carb">0g</strong><span>Carb</span></div>
+      <div><strong id="m-fat">0g</strong><span>Fat</span></div>
+      <div><strong id="m-sug">0g</strong><span>Sugar</span></div>
+      <div><strong id="m-sod">0mg</strong><span>Sod</span></div>
+    </div>
+  </header>
+
+  <section class="tray" id="tray" hidden>
+    <div class="tray-head">
+      <span id="tray-count">Your Tray (0)</span>
+      <button type="button" id="btn-clear" class="link-btn">Clear</button>
+    </div>
+    <ul class="tray-list" id="tray-list"></ul>
+  </section>
+
+  <section class="controls">
+    <input type="search" id="search" placeholder="Search Oreo, burger, chicken, cone…" autocomplete="off" />
+    <div class="filter-bar">
+      <label class="toggle">
+        <input type="checkbox" id="official-only" />
+        <span>Official DQ Nutrition Only</span>
+      </label>
+      <span class="count-pill" id="item-count">0 items</span>
+    </div>
+    <div class="tabs" id="tabs" role="tablist">
+      <button type="button" class="tab is-on" data-cat="all">All</button>
+      <button type="button" class="tab" data-cat="Blizzard Treats">Blizzards</button>
+      <button type="button" class="tab" data-cat="Burgers & Sandwiches">Burgers</button>
+      <button type="button" class="tab" data-cat="Chicken Strip Baskets">Chicken</button>
+      <button type="button" class="tab" data-cat="Classic Treats">Treats</button>
+      <button type="button" class="tab" data-cat="Snacks & Sides">Sides</button>
+      <button type="button" class="tab" data-cat="Drinks">Drinks</button>
+    </div>
+  </section>
+
+  <main class="menu-wrap">
+    <ul class="menu-list" id="menu-list"></ul>
+    <p class="empty" id="empty" hidden>No matching items. Try another search or uncheck Official Only.</p>
+  </main>
+
+  <footer class="ftr">
+    <a id="open-full" class="cta-btn" href="https://www.thequeendairymenu.us/dairy-queen-calculator" target="_blank" rel="noopener">
+      Open Full Meal Builder, Tax &amp; Bill Split →
+    </a>
+    <p class="disc">Independent fan tool by <a href="https://www.thequeendairymenu.us/" target="_blank" rel="noopener">The Queen Dairy Menu</a>. Not affiliated with Dairy Queen®.</p>
+  </footer>
+
+  <script src="popup.js"></script>
+</body>
+</html>
